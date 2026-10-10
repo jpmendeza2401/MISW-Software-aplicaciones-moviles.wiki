@@ -142,19 +142,3 @@ Tabla de asociación que relaciona intérpretes con coleccionistas.
 | `Performer` | `Album` | Muchos a muchos | `performer_albums_album` |
 | `Performer` | `Collector` | Muchos a muchos | `performer_collectors_collector` |
 | `Performer` | `Prize` | Muchos a muchos | `performer_prize` |
-
-## 5. Consideraciones técnicas
-
-- Los tipos de datos son aproximaciones obtenidas a partir de los valores insertados en el script SQL. Para confirmar los tipos reales, deben consultarse las definiciones de las tablas en PostgreSQL.
-- Los campos `birthDate`, `creationDate` y `bandId` admiten valores nulos en los datos de ejemplo.
-- El atributo `type` de `Performer` permite distinguir entre músicos individuales (`Musician`) y bandas (`Band`).
-- `CollectorAlbum` y `PerformerPrize` contienen atributos propios, por lo que se documentan como entidades asociativas.
-- Las tablas `performer_albums_album` y `performer_collectors_collector` implementan relaciones de muchos a muchos.
-- Las claves primarias y foráneas se describen conceptualmente; su configuración exacta debe verificarse en el esquema de la base de datos.
-
-## 6. Documentación relacionada
-
-- [[Inicio de la Wiki](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/wiki/Entidades-del-proyecto/Home)](Home)
-- [[Visión del proyecto](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/wiki/Entidades-del-proyecto/Vision-del-proyecto)](Vision-del-proyecto)
-- [[Arquitectura y diseño](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/wiki/Entidades-del-proyecto/Arquitectura-y-diseno)](Arquitectura-y-diseno)
-- [[Historias de usuario](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/wiki/Entidades-del-proyecto/Historias-de-usuario)](Historias-de-usuario)
