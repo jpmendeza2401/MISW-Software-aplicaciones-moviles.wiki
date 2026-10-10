@@ -4,8 +4,6 @@
 
 El modelo de datos de Vinilos representa la información relacionada con álbumes musicales, intérpretes, coleccionistas, canciones, comentarios y premios.
 
-La estructura identificada a partir del script SQL está compuesta por **10 tablas**, de las cuales ocho corresponden a entidades con atributos propios y dos funcionan como tablas de asociación para representar relaciones de muchos a muchos.
-
 ## 2. Entidades del sistema
 
 ### 2.1. Album
