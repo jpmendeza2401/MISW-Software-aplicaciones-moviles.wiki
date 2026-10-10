@@ -6,6 +6,7 @@
 
 -----------
 #### Arquitectura del sistema
+* [Entidades del proyecto](Entidades-del-proyecto)
 
 -----------
 #### Documentación para Usuarios
