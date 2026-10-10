@@ -6,8 +6,7 @@
 
 -----------
 #### Arquitectura del sistema
-* [Modelo Conceptual](Modelo-Conceptual)
-* [Glosario](Glosario)
+
 -----------
 #### Documentación para Usuarios
 
