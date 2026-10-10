@@ -98,8 +98,7 @@ Se definieron los siguientes lineamientos de trabajo:
 
 # 8. Anexos fotográficos  
 
-<img width="500"  alt="Captura de pantalla 2026-10-08 a la(s) 7 48 18 p m" src="https://github.com/user-attachments/assets/8ccb39e5-3de2-45fb-9db1-ad2a1f1333b1" />
-<img width="500"  alt="Captura de pantalla 2026-10-08 a la(s) 8 23 50 p m" src="https://github.com/user-attachments/assets/9ed6680d-2d9d-45ea-aec6-cba064fc5bf5" />
+<img width="300"  alt="Captura de pantalla 2026-10-08 a la(s) 7 48 18 p m" src="https://github.com/user-attachments/assets/8ccb39e5-3de2-45fb-9db1-ad2a1f1333b1" /><img width="300"  alt="Captura de pantalla 2026-10-08 a la(s) 8 23 50 p m" src="https://github.com/user-attachments/assets/9ed6680d-2d9d-45ea-aec6-cba064fc5bf5" />
 
 # 9. FIRMAS
 
