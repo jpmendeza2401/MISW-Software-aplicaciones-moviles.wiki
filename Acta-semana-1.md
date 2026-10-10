@@ -5,89 +5,104 @@
 
 | Campo | Descripción |
 |---|---|
-| **Proyecto** | Instituto Departamental de Salud de Nariño |
-| **Sistema / Aplicación** | ORFEO IDSN |
-| **Fecha** | Miércoles, 24 de junio de 2026 |
-| **Hora de inicio** | 9:00 a. m. |
-| **Hora de finalización** | 11:30 a. m. |
-| **Lugar / Medio** | Meet |
+| **Proyecto** | Ingeniería de software para aplicaciones móviles|
+| **Sistema / Aplicación** | Vinilos |
+| **Fecha** | Jueves, 8 de octubre de 2026 |
+| **Hora de inicio** | 7:00 p.m |
+| **Hora de finalización** | 9:00 p.m |
+| **Lugar / Medio** | Slack |
 
 ### Participantes
 
-- Karen Andrea Realpe Lancheros
-- Álvaro Rodrigo Guerra Florez
-- Juan Carlos Piñeros Cañas
-- Eivy Rodrigo Villota
+- Jhon Alejandro Angel
+- Diana Paola Cardozo
+- Alejandro Ortiz Bastidas
 - Juan Pablo Mendez Alonso
 
 ---
 
+
 # 1. OBJETIVO
 
-Realizar seguimiento a los hallazgos identificados durante la operación del sistema en producción, validar avances y establecer compromisos para su solución.
+Definir y organizar el alcance inicial del proyecto Aplicación Vinilos mediante la selección y asignación de historias de usuario (HU) entre los integrantes del equipo, establecer los lineamientos de trabajo colaborativo y acordar las actividades necesarias para iniciar el desarrollo del proyecto.
 
 # 2. RESUMEN EJECUTIVO
 
-Durante el seguimiento a la operación del sistema en producción, se revisaron los hallazgos reportados relacionados con requerimientos funcionales y fallos identificados por los usuarios. Se validó el estado de cada caso, verificando los avances realizados y priorizando las incidencias según su impacto en la operación.
+Durante la reunión se realizó la selección de las historias de usuario correspondientes a la Aplicación Vinilos y su distribución entre los integrantes del equipo, teniendo en cuenta las funcionalidades que se deben desarrollar.
 
-Como resultado, se establecieron compromisos para la implementación de ajustes, corrección de errores y atención de los requerimientos pendientes, con el fin de fortalecer la estabilidad, funcionalidad y continuidad del sistema.
+Asimismo, se abordaron aspectos relacionados con la planificación del trabajo, incluyendo la coordinación de horarios para realizar una sesión de *Planning Poker*, la creación del repositorio del proyecto y la configuración del tablero de seguimiento mediante GitHub Projects.
+
+Finalmente, se establecieron acuerdos y compromisos orientados a la definición funcional y visual de las historias de usuario asignadas, contemplando la elaboración de *mockups*, la definición de criterios de aceptación y el diseño del flujo de navegación de la aplicación.
 
 # 3. TEMAS TRATADOS
 
-Durante la reunión se revisó el estado de los hallazgos identificados en el sistema en producción, analizando los requerimientos funcionales, los fallos reportados, los avances de las soluciones implementadas y las acciones pendientes para su atención.
+Durante la reunión se trataron los siguientes temas relacionados con la organización, planificación y puesta en marcha del proyecto Aplicación Vinilos:
 
-Los temas tratados fueron los siguientes:
-
-- Revisión de fallos reportados en producción.
-- Estado de los requerimientos funcionales pendientes.
-- Validación de correcciones implementadas.
-- Priorización de incidencias según su impacto.
-- Definición de compromisos, responsables y fechas de seguimiento.
+- Selección y revisión de las historias de usuario (HU) que conformarán el alcance inicial de la aplicación.
+- Asignación de las historias de usuario entre los integrantes del equipo.
+- Coordinación de horarios para la realización de una sesión de *Planning Poker*, con el propósito de estimar el esfuerzo requerido para cada historia de usuario.
+- Creación y configuración del repositorio para la gestión del código fuente del proyecto.
+- Creación y organización de GitHub Projects para el seguimiento de tareas, actividades y avances.
+- Definición de acuerdos y compromisos relacionados con la comunicación, la colaboración y la distribución de responsabilidades del equipo.
+- Identificación de los entregables necesarios para cada historia de usuario, incluyendo *mockups*, criterios de aceptación y flujo de navegación.
 
 # 4. HALLAZGOS REVISADOS
 
-| ID | Hallazgo | Estado actual | Observaciones |
+| ID | Tema | Estado actual | Observaciones |
 |---|---|---|---|
-| 1 | PQRSFD (Aplicación para la gestión de PQRS) | Operativo | La aplicación está desplegada y operativa en producción. |
-| 2 | Otros - Radica tu petición | Operativo | La opción de radicación funciona correctamente para el usuario. |
-| 3 | Suscriptor-prestador | Validado | La visualización del prestador se muestra adecuadamente en el formulario. |
-| 4 | Nombre del usuario en información | Corregido | El nombre del usuario autenticado ahora es visible en la interfaz. |
-| 5 | Dirección sin estándar | Pendiente | Se requiere definir e implementar un formato único. |
-| 6 | Asunto | Optimizado | El campo "asunto" ha sido optimizado y permite una mejor captura. |
-| 7 | Heredar anexos (baja prioridad) | Pendiente | Se pospone para futuras iteraciones por su bajo impacto. |
-| 8 | Poder ver los radicados asociados | Operativo | La funcionalidad de consulta de radicados asociados está operativa. |
-| 9 | No mostrar asociados (cuando no corresponden) | Corregido | La opción de ocultar radicados asociados funciona correctamente. |
+| 1 | Historias de usuario | Seleccionadas y asignadas | Se definieron las historias de usuario que serán trabajadas por los integrantes del equipo. |
+| 2 | Distribución de responsabilidades | Definida inicialmente | Cada integrante quedó a cargo de las historias de usuario asignadas. |
+| 3 | Planning Poker | Pendiente de programación | Se requiere acordar el horario para realizar la estimación de las historias de usuario. |
+| 4 | Repositorio del proyecto | Por crear o configurar | Se requiere disponer de un repositorio centralizado para la gestión del código fuente. |
+| 5 | GitHub Projects | Por crear o configurar | Se requiere establecer un tablero para organizar y realizar seguimiento a las actividades del proyecto. |
+| 6 | Mockups | Pendientes de elaboración | Cada integrante deberá diseñar los mockups correspondientes a las historias de usuario asignadas. |
+| 7 | Criterios de aceptación | Pendientes de definición | Se deberán establecer las condiciones que permitan validar el cumplimiento de cada historia de usuario. |
+| 8 | Flujo de navegación | Pendiente de elaboración | Se deberá definir la navegación entre las pantallas y las funcionalidades de la aplicación. |
+| 9 | Acuerdos y compromisos del equipo | Definidos | Se establecieron lineamientos para la organización del trabajo y el cumplimiento de las actividades asignadas. |
 
 # 5. DECISIONES TOMADAS
 
-Se acordó realizar los ajustes y correcciones correspondientes a los hallazgos y requerimientos revisados durante la reunión, asignando responsables para su implementación.
+Como resultado de la reunión, se acordó avanzar en la preparación funcional y visual de la Aplicación Vinilos, tomando como base las historias de usuario seleccionadas y asignadas a los integrantes del equipo.
 
-Las soluciones deberán quedar listas para su validación en la siguiente sesión de seguimiento, en la cual se verificará su correcto funcionamiento y se determinará el cierre de los casos que hayan sido atendidos satisfactoriamente.
+Se definieron los siguientes lineamientos de trabajo:
+
+- Cada integrante elaborará los *mockups* correspondientes a las historias de usuario que tenga asignadas.
+- Cada historia de usuario deberá contar con criterios de aceptación claros y verificables, que permitan validar el cumplimiento de los requerimientos definidos.
+- Se elaborará el flujo de navegación de la aplicación para representar la interacción entre las diferentes pantallas y funcionalidades.
+- Se coordinará una sesión de *Planning Poker* para estimar el esfuerzo y la complejidad de las historias de usuario.
+- Se dispondrá de un repositorio centralizado para gestionar el código fuente y facilitar el trabajo colaborativo.
+- Se creará y configurará un tablero en GitHub Projects para organizar las actividades, asignar responsables y realizar seguimiento a los avances.
+- Los integrantes del equipo deberán cumplir los compromisos adquiridos y mantener una comunicación activa sobre el progreso de sus actividades.
 
 # 6. COMPROMISOS
 
 | Número | Actividad | Responsable | Fecha de compromiso |
 |---|---|---|---|
-| 1 | PQRSFD (Aplicación para la gestión de PQRS) | Por asignar | 01-07-2026 |
-| 2 | Otros - Radica tu petición | Por asignar | 01-07-2026 |
-| 3 | Suscriptor-prestador | Por asignar | 01-07-2026 |
-| 4 | Nombre del usuario en información | Por asignar | 01-07-2026 |
-| 5 | Dirección sin estándar | Por asignar | 01-07-2026 |
-| 6 | Asunto | Por asignar | 01-07-2026 |
-| 7 | Heredar anexos (baja prioridad) | Por asignar | 01-07-2026 |
-| 8 | Poder ver los radicados asociados | Por asignar | 01-07-2026 |
-| 9 | No mostrar asociados (cuando no corresponden) | Por asignar | 01-07-2026 |
+| 1 | Elaborar los mockups correspondientes a cada historia de usuario asignada. | Cada integrante, según sus HU | Por definir |
+| 2 | Definir los criterios de aceptación para cada historia de usuario asignada. | Cada integrante, según sus HU | Por definir |
+| 3 | Diseñar y documentar el flujo de navegación de la aplicación. | Equipo del proyecto | Por definir |
+| 4 | Acordar el horario y realizar la sesión de Planning Poker para estimar las historias de usuario. | Todo el equipo | Por definir |
+| 5 | Crear y configurar el repositorio del proyecto para la gestión del código fuente. | Responsable por definir | Por definir |
+| 6 | Crear y configurar GitHub Projects para el seguimiento de las actividades. | Responsable por definir | Por definir |
+| 7 | Cumplir los acuerdos de comunicación, colaboración y entrega de actividades establecidos por el equipo. | Todos los integrantes | Permanente |
 
 # 7. RIESGOS IDENTIFICADOS
 
-| Riesgo | Impacto | Acción |
+| Riesgo | Impacto | Acción preventiva |
 |---|---|---|
-| Pendiente de identificación | Por determinar | Identificar y documentar los riesgos asociados a los hallazgos que continúan pendientes. |
+| Falta de claridad en los criterios de aceptación de las historias de usuario. | Interpretaciones diferentes de los requerimientos y dificultades para validar las funcionalidades. | Definir criterios de aceptación claros, específicos y verificables para cada historia de usuario. |
+| Retrasos en la elaboración de los mockups y el flujo de navegación. | Demoras en la validación de las funcionalidades y en las siguientes actividades del proyecto. | Establecer fechas de entrega y realizar seguimiento periódico a los avances. |
+| Falta de estimación del esfuerzo de las historias de usuario. | Dificultades para planificar las actividades y distribuir adecuadamente la carga de trabajo. | Programar y realizar la sesión de Planning Poker. |
+| Falta de centralización del código y del seguimiento de tareas. | Pérdida de trazabilidad, duplicidad de actividades y dificultades de colaboración. | Crear el repositorio y configurar GitHub Projects. |
+| Incumplimiento de los compromisos individuales. | Retrasos en los entregables y afectación del avance general del proyecto. | Mantener comunicación activa, reportar bloqueos oportunamente y realizar seguimiento a las tareas asignadas. |
 
-# 8. FIRMAS
+# 8. Anexos fotográficos  
+
+# 9. FIRMAS
 
 | Rol | Nombre / Firma |
 |---|---|
 | Líder de la reunión | ______________________________ |
-| Representante funcional | ______________________________ |
-| Líder técnico | ______________________________ |
+| Representante del equipo | ______________________________ |
+| Responsable técnico | ______________________________ |
+
