@@ -7,9 +7,9 @@
 |---|---|
 | **Proyecto** | Ingeniería de software para aplicaciones móviles |
 | **Sistema / Aplicación** | Vinilos |
-| **Fecha** | Por confirmar |
-| **Hora de inicio** | Por confirmar |
-| **Hora de finalización** | Por confirmar |
+| **Fecha** | 15 de octubre del 2026 |
+| **Hora de inicio** | 7:00 pm |
+| **Hora de finalización** | 9:00 pm |
 | **Lugar / Medio** | Slack |
 
 ### Participantes
@@ -97,12 +97,7 @@ Como resultado de la reunión, se establecieron los siguientes acuerdos y decisi
 
 # 8. ANEXOS
 
-Se podrán incluir como evidencias de la reunión:
 
-- Capturas de pantalla de la sesión de Planning Poker.
-- Evidencias del backlog creado y organizado en GitHub Projects.
-- Capturas de los milestones creados y de la asignación de actividades.
-- Evidencias adicionales de los compromisos completados desde el Acta 1.
 
 # 9. FIRMAS
 
