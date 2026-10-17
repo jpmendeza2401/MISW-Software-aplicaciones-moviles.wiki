@@ -95,7 +95,10 @@ Como resultado de la reunión, se establecieron los siguientes acuerdos y decisi
 | Retrasos en las actividades asignadas a los integrantes. | Afectación de las entregas y de los objetivos establecidos. | Realizar seguimiento periódico y comunicar oportunamente las dificultades. |
 | Dependencias entre historias de usuario o tareas. | Bloqueos en el desarrollo de determinadas funcionalidades. | Identificar las dependencias y coordinar su resolución entre los integrantes del equipo. |
 
-# 8. ANEXOS
+# 8. ANEXOS FOTOGRAFICOS
+<img width="420" alt="Captura de pantalla 2026-10-15 a la(s) 8 21 37 p m" src="https://github.com/user-attachments/assets/cfab6bc9-d78b-4569-8229-4916e58f7279" /><img width="420" alt="Captura de pantalla 2026-10-17 a la(s) 8 53 22 a m" src="https://github.com/user-attachments/assets/6233c9ba-9205-4cbc-a619-705705e449a4" />
+
+
 
 
 
