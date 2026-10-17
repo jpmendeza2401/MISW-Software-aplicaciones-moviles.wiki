@@ -14,4 +14,5 @@
 -----------
 #### Seguimiento y Control
 * [Acta Semana 1](Acta-semana-1)
+* [Acta Semana 2](Acta-semana-2)
 -----------
