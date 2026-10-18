@@ -100,7 +100,7 @@ La documentación se organizará en las siguientes secciones:
 - **[Sprint 1](Sprint-1):** planificación, desarrollo y entregables de la primera iteración.
 - **[Sprint 2](Sprint-2):** planificación, desarrollo y entregables de la segunda iteración.
 - **[Sprint 3](Sprint-3):** planificación, desarrollo y entregables de la tercera iteración.
-- **[Acuerdos del equipo](Acuerdos-del-equipo):** reglas de trabajo, responsabilidades y compromisos.
+- **[Acuerdos del equipo](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/wiki/Acuerdos-de-grupo):** reglas de trabajo, responsabilidades y compromisos.
 
 ## Equipo de trabajo
 
