@@ -29,13 +29,13 @@ A continuación, se presentan las historias de usuario que conforman el alcance 
 | ID | Historia de usuario | Puntos de historia |
 |---|---|---|
 | HU01 | [[Consultar catálogo de álbumes](https://github.com/users/jpmendeza2401/projects/3/views/1?pane=issue&itemId=268631725&issue=jpmendeza2401%7CMISW-Software-aplicaciones-moviles%7C9)] | 3 |
-| HU02 | [[Consultar información detallada de un álbum](https://chatgpt.com/c/REEMPLAZAR_URL_HU02)] | 3 |
-| HU05 | [[Consultar listado de coleccionistas](https://chatgpt.com/c/REEMPLAZAR_URL_HU05)](REEMPLAZAR_URL_HU05) | 3 |
-| HU06 | [[Consultar información detallada de coleccionista](https://chatgpt.com/c/REEMPLAZAR_URL_HU06)](REEMPLAZAR_URL_HU06) | 3 |
-| HU07 | [[Crear un álbum](https://chatgpt.com/c/REEMPLAZAR_URL_HU07)](REEMPLAZAR_URL_HU07) | 5 |
-| HU08 | [[Asociar tracks con un álbum](https://chatgpt.com/c/REEMPLAZAR_URL_HU08)](REEMPLAZAR_URL_HU08) | 3 |
-| HU09 | [[Comentar un álbum](https://chatgpt.com/c/REEMPLAZAR_URL_HU09)](REEMPLAZAR_URL_HU09) | 3 |
-| HU11 | [[Agregar álbum a la colección del coleccionista](https://chatgpt.com/c/REEMPLAZAR_URL_HU11)](REEMPLAZAR_URL_HU11) | 3 |
+| HU02 | [[Consultar información detallada de un álbum](https://github.com/users/jpmendeza2401/projects/3/views/1?pane=issue&itemId=268632349&issue=jpmendeza2401%7CMISW-Software-aplicaciones-moviles%7C10)] | 3 |
+| HU05 | [[Consultar listado de coleccionistas](https://github.com/users/jpmendeza2401/projects/3/views/1?pane=issue&itemId=267880662&issue=jpmendeza2401%7CMISW-Software-aplicaciones-moviles%7C3)] | 3 |
+| HU06 | [[Consultar información detallada de coleccionista](https://github.com/users/jpmendeza2401/projects/3/views/1?pane=issue&itemId=267881203&issue=jpmendeza2401%7CMISW-Software-aplicaciones-moviles%7C4)] | 3 |
+| HU07 | [[Crear un álbum](https://github.com/users/jpmendeza2401/projects/3/views/1?pane=issue&itemId=267881451&issue=jpmendeza2401%7CMISW-Software-aplicaciones-moviles%7C5)] | 5 |
+| HU08 | [[Asociar tracks con un álbum](https://github.com/users/jpmendeza2401/projects/3/views/1?pane=issue&itemId=267882567&issue=jpmendeza2401%7CMISW-Software-aplicaciones-moviles%7C8)] | 3 |
+| HU09 | [[Comentar un álbum](https://github.com/users/jpmendeza2401/projects/3/views/1?pane=issue&itemId=267881821&issue=jpmendeza2401%7CMISW-Software-aplicaciones-moviles%7C6)] | 3 |
+| HU11 | [[Agregar álbum a la colección del coleccionista](https://github.com/users/jpmendeza2401/projects/3/views/1?pane=issue&itemId=267882196&issue=jpmendeza2401%7CMISW-Software-aplicaciones-moviles%7C7)] | 3 |
 
 ## 3. Tablero del backlog
 
