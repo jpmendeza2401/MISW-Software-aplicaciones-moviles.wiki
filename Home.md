@@ -91,7 +91,7 @@ La documentación de cada iteración se organizará en esta Wiki para facilitar 
 
 La documentación se organizará en las siguientes secciones:
 
-- **[Visión del proyecto](Vision-del-proyecto):** propósito, alcance y objetivos de la aplicación.
+- **[Visión del proyecto](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/wiki/Visi%C3%B3n-Proyecto):** propósito, alcance y objetivos de la aplicación.
 - **[Historias de usuario](Historias-de-usuario):** funcionalidades, criterios de aceptación y responsables.
 - **[Diseño UX/UI](Diseno-UX-UI):** mockups, prototipos y flujo de navegación.
 - **[Arquitectura y diseño](Arquitectura-y-diseno):** decisiones técnicas y estructura de la solución.
