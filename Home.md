@@ -93,13 +93,13 @@ La documentación se organizará en las siguientes secciones:
 
 - **[Visión del proyecto](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/wiki/Visi%C3%B3n-Proyecto):** propósito, alcance y objetivos de la aplicación.
 - **[Backlog Proyecto](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/wiki/Backlog-del-proyecto):** funcionalidades, criterios de aceptación, mockups y responsables.
-- **[Prototipo Navegable(https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/wiki/Backlog-del-proyecto):** mockups, prototipos y flujo de navegación.
+- **[Prototipo Navegable(https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/wiki/Prototipo-navegable):** Prototipo y flujo de navegación.
 - **[Arquitectura y diseño](Arquitectura-y-diseno):** decisiones técnicas y estructura de la solución.
 - **[Estrategia de pruebas](Estrategia-de-pruebas):** planificación, ejecución y resultados de pruebas.
-- **[Sprint 0 - Inception](Sprint-0-Inception):** backlog inicial, estimaciones y diseño preliminar.
-- **[Sprint 1](Sprint-1):** planificación, desarrollo y entregables de la primera iteración.
-- **[Sprint 2](Sprint-2):** planificación, desarrollo y entregables de la segunda iteración.
-- **[Sprint 3](Sprint-3):** planificación, desarrollo y entregables de la tercera iteración.
+- **[Sprint 0 - Inception](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/milestone/1):** backlog inicial, estimaciones y diseño preliminar.
+- **[Sprint 1](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/milestone/2):** planificación, desarrollo y entregables de la primera iteración.
+- **[Sprint 2](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/milestone/3):** planificación, desarrollo y entregables de la segunda iteración.
+- **[Sprint 3](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/milestone/4):** planificación, desarrollo y entregables de la tercera iteración.
 - **[Acuerdos del equipo](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/wiki/Acuerdos-de-grupo):** reglas de trabajo, responsabilidades y compromisos.
 
 ## Equipo de trabajo
