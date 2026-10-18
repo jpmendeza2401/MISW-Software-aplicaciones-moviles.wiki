@@ -11,6 +11,7 @@
 -----------
 #### Documentación para Usuarios
 * [Backlog del proyecto](Backlog-del-proyecto)
+* [Prototipo Navegable](Prototipo-navegable)
 -----------
 #### Seguimiento y Control
 * [Acta Semana 1](Acta-semana-1)
