@@ -28,8 +28,8 @@ A continuación, se presentan las historias de usuario que conforman el alcance 
 
 | ID | Historia de usuario | Puntos de historia |
 |---|---|---|
-| HU01 | [[Consultar catálogo de álbumes](https://github.com/users/jpmendeza2401/projects/3/views/1?pane=issue&itemId=268631725&issue=jpmendeza2401%7CMISW-Software-aplicaciones-moviles%7C9)](REEMPLAZAR_URL_HU01) | 3 |
-| HU02 | [[Consultar información detallada de un álbum](https://chatgpt.com/c/REEMPLAZAR_URL_HU02)](REEMPLAZAR_URL_HU02) | 3 |
+| HU01 | [[Consultar catálogo de álbumes](https://github.com/users/jpmendeza2401/projects/3/views/1?pane=issue&itemId=268631725&issue=jpmendeza2401%7CMISW-Software-aplicaciones-moviles%7C9)] | 3 |
+| HU02 | [[Consultar información detallada de un álbum](https://chatgpt.com/c/REEMPLAZAR_URL_HU02)] | 3 |
 | HU05 | [[Consultar listado de coleccionistas](https://chatgpt.com/c/REEMPLAZAR_URL_HU05)](REEMPLAZAR_URL_HU05) | 3 |
 | HU06 | [[Consultar información detallada de coleccionista](https://chatgpt.com/c/REEMPLAZAR_URL_HU06)](REEMPLAZAR_URL_HU06) | 3 |
 | HU07 | [[Crear un álbum](https://chatgpt.com/c/REEMPLAZAR_URL_HU07)](REEMPLAZAR_URL_HU07) | 5 |
