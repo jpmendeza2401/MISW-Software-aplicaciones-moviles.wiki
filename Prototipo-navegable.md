@@ -10,6 +10,8 @@ Puedes explorar el diseño interactivo de la aplicación a través del siguiente
 
 **[[Abrir prototipo navegable de Vinilos en Figma](https://www.figma.com/proto/3lK5DwZaWLHbV5gh7686cq/Colecciones_Musica_v2?node-id=73-12&p=f&t=NDWDotYeyOuR6MKP-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=73%3A12)](https://www.figma.com/proto/3lK5DwZaWLHbV5gh7686cq/Colecciones_Musica_v2?node-id=73-12&p=f&t=NDWDotYeyOuR6MKP-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=73%3A12)**
 
+También a continuación se encuentra un video explicativo del prototipo navegable que realizamos: https://youtu.be/xtfLuYGUB00
+
 ## 3. Objetivo del prototipo
 
 El prototipo tiene como propósito representar visualmente la experiencia de usuario de Vinilos, facilitando la revisión de las pantallas, los elementos de interacción y la navegación entre las funcionalidades de la aplicación.
