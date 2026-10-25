@@ -8,8 +8,8 @@
 | **Proyecto** | Ingeniería de software para aplicaciones móviles |
 | **Sistema / Aplicación** | Vinilos |
 | **Fecha** | 22 de octubre de 2026 |
-| **Hora de inicio** | Por definir |
-| **Hora de finalización** | Por definir |
+| **Hora de inicio** | 7:00 pm |
+| **Hora de finalización** | 9:00 pm |
 | **Lugar / Medio** | Slack |
 
 ### Participantes
