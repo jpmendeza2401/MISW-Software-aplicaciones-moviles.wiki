@@ -8,6 +8,7 @@
 #### Arquitectura del sistema
 * [Entidades del proyecto](Entidades-del-proyecto)
 * [Diseño Arquitectonico](Diseño-Arquitectonico)
+* [video-pruebas](video-pruebas)
 
 -----------
 #### Documentación para Usuarios
