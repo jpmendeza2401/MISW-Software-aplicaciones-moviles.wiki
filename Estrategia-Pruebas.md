@@ -440,7 +440,3 @@ Una iteración se considera lista para entregar cuando:
 | E2E con Kraken que se ejecutan exitosamente | Sección 6.4 y reportes de Kraken publicados (sección 9). |
 | Resultados en el repositorio y errores como issues | Sección 9: `docs/pruebas/` y issues con etiqueta `bug`. |
 
----
-
-### Pendientes de confirmar con el equipo
-- [ ] Revisar el `minSdk` actual del proyecto.
