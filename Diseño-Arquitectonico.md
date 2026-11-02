@@ -9,5 +9,19 @@ Componentes | Representa la colaboración entre los módulos de la aplicación.
 Despliegue | Representa la distribución de los elementos y su comunicación en ejecución.
 
 <p><span>La relación entre estos diagramas permite mantener trazabilidad entre los requerimientos funcionales y la solución arquitectónica propuesta.</span></p><h2><span>10. Conclusiones</span></h2><p><span>La arquitectura propuesta para las dos primeras historias de usuario de Vinilos permite separar las responsabilidades de presentación, lógica de presentación, acceso a datos y comunicación con el backend.</span></p><p><span>Para la consulta del catálogo se utiliza el flujo conformado por </span><code><span>AlbumListActivity</span></code><span>, </span><code><span>AlbumListViewModel</span></code><span> y </span><code><span>AlbumListRepository</span></code><span>.</span></p><p><span>Para la consulta de información detallada se utiliza </span><code><span>AlbumDetailActivity</span></code><span>, junto con los ViewModels y repositorios encargados de recuperar la información del álbum y sus entidades relacionadas.</span></p><p><span>La reutilización de los servicios de comunicación permite que ambas funcionalidades compartan la infraestructura de red y accedan a la API REST Vinilos.</span></p><p><span>Finalmente, los diagramas proporcionan una visión integral de la solución, facilitando su comprensión, mantenimiento y evolución.</span></p></body></html><!--EndFragment-->
+
+## 11. Documento de arquitectura
+
+Para complementar los diagramas y la descripción de la solución, se adjunta el documento de arquitectura que contiene el análisis detallado de las dos primeras historias de usuario.
+
+📄 **[[Descargar documento de arquitectura – Vinilos](https://chatgpt.com/c/URL_DOCUMENTO)](URL_DOCUMENTO)**
+
+El documento incluye:
+- Descripción de las historias de usuario.
+- Análisis de los diagramas de clases y paquetes.
+- Análisis del diagrama de componentes.
+- Análisis del diagrama de despliegue.
+- Relación entre los diagramas y conclusiones.
+
 </body>
 </html>
