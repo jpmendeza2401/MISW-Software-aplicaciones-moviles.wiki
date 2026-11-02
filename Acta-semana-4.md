@@ -7,7 +7,7 @@
 |---|---|
 | **Proyecto** | Ingeniería de software para aplicaciones móviles |
 | **Sistema / Aplicación** | Vinilos |
-| **Fecha** | Jueves, 29 de octubre de 2026 - domingo 1 de noviembre de 2026|
+| **Fecha** | Jueves, 29 de octubre de 2026 - domingo, 1 de noviembre de 2026|
 | **Hora de inicio** | 7:00 p.m. |
 | **Hora de finalización** | 9:00 p.m. |
 | **Lugar / Medio** | Slack |
