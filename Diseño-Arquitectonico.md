@@ -14,7 +14,9 @@ Despliegue | Representa la distribución de los elementos y su comunicación en 
 
 Para complementar los diagramas y la descripción de la solución, se adjunta el documento de arquitectura que contiene el análisis detallado de las dos primeras historias de usuario.
 
-📄 **[[Descargar documento de arquitectura – Vinilos](https://chatgpt.com/c/URL_DOCUMENTO)](URL_DOCUMENTO)**
+📄 **[[Descargar documento de arquitectura – Vinilos](
+[Documento_Arquitectura_Vinilos_Grupo06.docx](https://github.com/user-attachments/files/34253562/Documento_Arquitectura_Vinilos_Grupo06.docx)
+)
 
 El documento incluye:
 - Descripción de las historias de usuario.
