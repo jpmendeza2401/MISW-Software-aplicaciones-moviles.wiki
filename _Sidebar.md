@@ -7,6 +7,7 @@
 -----------
 #### Arquitectura del sistema
 * [Entidades del proyecto](Entidades-del-proyecto)
+* [Documento de arquitectura](Documento-Arquitectura)
 
 -----------
 #### Documentación para Usuarios
