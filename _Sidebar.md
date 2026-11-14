@@ -15,6 +15,8 @@
 * [Backlog del proyecto](Backlog-del-proyecto)
 * [Prototipo Navegable](Prototipo-navegable)
 * [Estrategia de pruebas](Estrategia-Pruebas)
+* [Informe Desempeño](Informe-desempeno)
+* [Informe Micro Optimizaciones](Informe-micro-optimizaciónes)
 -----------
 #### Seguimiento y Control
 * [Acta Semana 1](Acta-semana-1)
