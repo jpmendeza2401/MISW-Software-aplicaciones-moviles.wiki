@@ -1,9 +1,4 @@
 # Diagrama de velocidad
-
-Velocidad semanal del proyecto Vinilos, medida en **PRs integrados a `dev`** y **commits** (sin merges). 
-
-Semanas de lunes a domingo, desde el 19 de octubre de 2026 hasta el 15 de noviembre de 2026.
-
 ## PRs integrados por semana
 
 ```mermaid
