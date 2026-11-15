@@ -15,7 +15,7 @@
 * [Backlog del proyecto](Backlog-del-proyecto)
 * [Prototipo Navegable](Prototipo-navegable)
 * [Estrategia de pruebas](Estrategia-Pruebas)
-* [Informe Desempeño](Informe-desempeno)
+* [Informe Desempeño - Perfilamiento de la app](Informe-desempeno)
 * [Informe Micro Optimizaciones](Informe-micro-optimizaciónes)
 * [Diagrama de velocidad](Diagrama-velocidad)
 -----------
