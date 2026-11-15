@@ -17,6 +17,7 @@
 * [Estrategia de pruebas](Estrategia-Pruebas)
 * [Informe Desempeño](Informe-desempeno)
 * [Informe Micro Optimizaciones](Informe-micro-optimizaciónes)
+* [Diagrama de velocidad](Diagrama-velocidad)
 -----------
 #### Seguimiento y Control
 * [Acta Semana 1](Acta-semana-1)
