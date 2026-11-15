@@ -18,6 +18,7 @@
 * [Informe Desempeño - Perfilamiento de la app](Informe-desempeno)
 * [Informe Micro Optimizaciones](Informe-micro-optimizaciónes)
 * [Diagrama de velocidad](Diagrama-velocidad)
+* [Perfilamiento dispositivos](Perfilamiento-dispositivos)
 -----------
 #### Seguimiento y Control
 * [Acta Semana 1](Acta-semana-1)
