@@ -8,6 +8,7 @@
 #### Arquitectura del sistema
 * [Entidades del proyecto](Entidades-del-proyecto)
 * [Diseño Arquitectonico](Diseño-Arquitectonico)
+* [Diseño Arquitectonico iteración 2](Diseño-Arquitectonico-2)
 * [video-pruebas](video-pruebas)
 
 -----------
