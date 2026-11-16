@@ -10,13 +10,13 @@
 * [Diseño Arquitectonico](Diseño-Arquitectonico)
 * [Diseño Arquitectonico iteración 2](Diseño-Arquitectonico-2)
 * [video-pruebas](video-pruebas)
-* [Estrategia-Pruebas_V3](Estrategia-Pruebas_V3)
 
 -----------
 #### Documentación para Usuarios
 * [Backlog del proyecto](Backlog-del-proyecto)
 * [Prototipo Navegable](Prototipo-navegable)
 * [Estrategia de pruebas](Estrategia-Pruebas)
+* [Estrategia-Pruebas_V3](Estrategia-Pruebas_V3)
 * [Informe Desempeño - Perfilamiento de la app](Informe-desempeno)
 * [Informe Micro Optimizaciones](Informe-micro-optimizaciónes)
 * [Diagrama de velocidad](Diagrama-velocidad)
