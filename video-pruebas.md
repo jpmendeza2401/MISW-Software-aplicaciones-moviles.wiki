@@ -50,6 +50,8 @@ Ejecución de las pruebas automatizadas con Kraken. Dispositivo: Honor NAA-LX3 (
 
 Código de las pruebas: [`e2e-kraken/`](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/tree/dev/e2e-kraken) · Estrategia: [[Estrategia de pruebas|Estrategia-Pruebas]]
 
+**Vinilos - Demo de las 5 historias de usuario entregadas**
+
 <div align="center">
 
 https://github.com/user-attachments/assets/0447569c-531a-4656-8a05-4135cdb5664b
