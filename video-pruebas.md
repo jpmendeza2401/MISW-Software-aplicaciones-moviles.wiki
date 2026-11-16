@@ -54,6 +54,6 @@ Código de las pruebas: [`e2e-kraken/`](https://github.com/jpmendeza2401/MISW-So
 
 <div align="center">
 
-https://github.com/user-attachments/assets/0447569c-531a-4656-8a05-4135cdb5664b
+https://youtube.com/shorts/oiADlQ36m5I
 
 </div>
