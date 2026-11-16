@@ -1,5 +1,6 @@
 # Estrategia de pruebas · Aplicación Vinilos
 
+| | |
 |---|---|
 | Versión | 3.0 (iteraciones 1 y 2) |
 | Fecha | 15/11/2026 |
