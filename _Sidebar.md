@@ -20,6 +20,7 @@
 * [Informe Desempeño - Perfilamiento de la app](Informe-desempeno)
 * [Informe Micro Optimizaciones](Informe-micro-optimizaciónes)
 * [Diagrama de velocidad](Diagrama-velocidad)
+* [Reflexion Estimaciòn Iteracion 1](Reflexion-estimacion-iteracion-1)
 -----------
 #### Seguimiento y Control
 * [Acta Semana 1](Acta-semana-1)
