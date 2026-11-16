@@ -1,0 +1,1 @@
+https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/blob/main/docs/optimizacion/lint-comparativo.md
