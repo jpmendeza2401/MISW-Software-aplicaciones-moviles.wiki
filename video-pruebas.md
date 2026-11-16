@@ -3,7 +3,7 @@
 Ejecución de las pruebas automatizadas con Kraken para HU01 y HU02.
 Dispositivo: Honor NAA-LX3 (Android 15) · APK `remoteDebug` · 6 escenarios, 6 pasaron.
 
-https://github.com/user-attachments/assets/PEGA-AQUI-TU-ENLACE
+https://youtube.com/shorts/oiADlQ36m5I
 
 | HU | Escenario | Resultado |
 |---|---|---|
