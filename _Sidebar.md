@@ -10,6 +10,7 @@
 * [Diseño Arquitectonico](Diseño-Arquitectonico)
 * [Diseño Arquitectonico iteración 2](Diseño-Arquitectonico-2)
 * [video-pruebas](video-pruebas)
+* [Estrategia-Pruebas_V3](Estrategia-Pruebas_V3)
 
 -----------
 #### Documentación para Usuarios
