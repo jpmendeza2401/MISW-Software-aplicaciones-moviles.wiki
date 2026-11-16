@@ -48,7 +48,7 @@ Ejecución de las pruebas automatizadas con Kraken. Dispositivo: Honor NAA-LX3 (
 | HU02 | CA02.3 Comentarios | ✅ |
 | HU02 | CA02.5 Volver al listado | ✅ |
 
-Código de las pruebas: [`e2e-kraken/`](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/tree/dev/e2e-kraken) · Estrategia: [[Estrategia de pruebas · Iteración 2|Estrategia de pruebas · Iteración 2]]
+Código de las pruebas: [`e2e-kraken/`](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/tree/dev/e2e-kraken) · Estrategia: [Estrategia de pruebas · Iteración 2](Estrategia-de-pruebas-·-Iteración-2)
 
 **Vinilos - Demo de las 5 historias de usuario entregadas**
 
