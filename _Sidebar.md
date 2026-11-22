@@ -33,4 +33,5 @@
 * [Restrospectiva sprint 1](Retrospectiva-sprint-1)
 * [Acta Semana 6](Acta-semana-6)
 * [Acta Semana 7](Acta-semana-7)
+* [Restrospectiva sprint 2](Retrospectiva-sprint-2)
 -----------
