@@ -19,6 +19,7 @@
 * [Estrategia de pruebas · Iteración 2](Estrategia-de-pruebas-·-Iteración-2)
 * [Estrategia de pruebas · Iteración 3](Estrategia-de-pruebas-·-Iteración-3)
 * [Informe Desempeño - Perfilamiento de la app](Informe-desempeno)
+* [Informe Desempeño - Perfilamiento de la app iteración 3](Informe-desempeño3)
 * [Informe Accesibilidad](Informe-Accesibilidad)
 * [Informe Micro Optimizaciones](Informe-micro-optimizaciónes)
 * [Diagrama de velocidad](Diagrama-velocidad)
