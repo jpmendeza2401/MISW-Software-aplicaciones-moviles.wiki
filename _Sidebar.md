@@ -17,6 +17,7 @@
 * [Prototipo Navegable](Prototipo-navegable)
 * [Estrategia de pruebas · Iteración 1](Estrategia-de-pruebas-·-Iteración-1)
 * [Estrategia de pruebas · Iteración 2](Estrategia-de-pruebas-·-Iteración-2)
+* [Estrategia de pruebas · Iteración 3](Estrategia-de-pruebas-·-Iteración-3)
 * [Informe Desempeño - Perfilamiento de la app](Informe-desempeno)
 * [Informe Micro Optimizaciones](Informe-micro-optimizaciónes)
 * [Diagrama de velocidad](Diagrama-velocidad)
