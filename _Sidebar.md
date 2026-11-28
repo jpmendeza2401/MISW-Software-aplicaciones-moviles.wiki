@@ -23,6 +23,7 @@
 * [Informe Accesibilidad](Informe-Accesibilidad)
 * [Informe Micro Optimizaciones](Informe-micro-optimizaciónes)
 [Informe Micro Optimizaciones iteración 3](Informe-micro-optimizaciónes-3)
+* [Buenas practicas utilizadas iteración 3](Buenas-practicas)
 * [Diagrama de velocidad](Diagrama-velocidad)
 * [Reflexion Estimaciòn Iteracion 1](Reflexion-estimacion-iteracion-1)
 * [Reflexion Estimaciòn Iteracion 2](Reflexion-estimacion-iteracion-2)
