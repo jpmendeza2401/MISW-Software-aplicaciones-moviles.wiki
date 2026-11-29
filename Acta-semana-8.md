@@ -106,11 +106,7 @@ Como resultado de la reunión, se establecieron los siguientes acuerdos y decisi
 | Inconsistencias entre la arquitectura documentada y la implementación actual. | Dificultad para comprender y mantener la solución desarrollada. | Revisar los componentes y flujos implementados antes de consolidar la actualización de arquitectura. |
 | Falta de coordinación entre los responsables de los documentos. | Duplicidad de información o diferencias entre los entregables técnicos. | Realizar revisiones conjuntas y acordar criterios comunes de documentación. |
 
-# 8. ANEXOS
-
-*Se incluirán las evidencias de las pruebas de accesibilidad realizadas con Accessibility Scanner, los resultados de las pruebas automatizadas y los avances de los documentos de microoptimizaciones, estrategia de pruebas, reporte de accesibilidad y arquitectura.*
-
-# 9. FIRMAS
+# 8. FIRMAS
 
 | Nombre | Firma |
 |---|---|
