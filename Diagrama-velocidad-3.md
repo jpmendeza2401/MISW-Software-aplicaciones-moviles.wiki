@@ -2,12 +2,12 @@
 <body>
 <!--StartFragment--><h1><span>Diagrama de velocidad – Sprint 3</span></h1><p><span>El Sprint 3 tuvo una duración de dos semanas, comprendidas entre el </span><strong><span>16 y el 29 de noviembre de 2026</span></strong><span>. Durante este periodo se trabajaron las historias de usuario HU07, HU08 y HU11, junto con actividades de integración, pruebas, ajustes y optimización.</span></p><h2><span>PRs integrados por semana</span></h2><pre>
 ```mermaid
-<code><span>xychart-beta
+xychart-beta
     title "Velocidad semanal - PRs integrados a dev"
     x-axis ["16-22 nov", "23-29 nov"]
     y-axis "PRs integrados" 0 --&gt; 5
     bar [3, 4]
-    line [3, 4]</span></code>
+    line [3, 4]
 ```
 
 </pre><h2><span>Commits por semana</span></h2><pre><code><span>xychart-beta
