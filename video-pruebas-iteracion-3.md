@@ -32,8 +32,6 @@ Minuto | Qué se ve | HU
 
 ## 🎬 Recorrido general de la app
 
-[![[Recorrido general de la app Vinilos](https://youtu.be/ID_VIDEO_RECORRIDO)](https://img.youtube.com/vi/ID_VIDEO_RECORRIDO/maxresdefault.jpg)](https://youtu.be/ID_VIDEO_RECORRIDO)
-
 *Duración aprox. 3 min · Dispositivo físico NAA-LX3 · Android 15 (API 35) · APK remoteDebug contra el backend desplegado.*
 
 | Minuto | Qué se ve | HU |
