@@ -9,6 +9,7 @@
 * [Entidades del proyecto](Entidades-del-proyecto)
 * [Diseño Arquitectonico](Diseño-Arquitectonico)
 * [Diseño Arquitectonico iteración 2](Diseño-Arquitectonico-2)
+* [Diseño Arquitectonico iteración 3](Diseño-Arquitectonico-3)
 * [video-pruebas](video-pruebas)
 
 -----------
