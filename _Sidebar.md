@@ -11,6 +11,7 @@
 * [Diseño Arquitectonico iteración 2](Diseño-Arquitectonico-2)
 * [Diseño Arquitectonico iteración 3](Diseño-Arquitectonico-3)
 * [video-pruebas](video-pruebas)
+* [video-pruebas-iteracion-3](video-pruebas-iteracion-3)
 
 -----------
 #### Documentación para Usuarios
