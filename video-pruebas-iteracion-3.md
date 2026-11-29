@@ -30,7 +30,11 @@ Minuto | Qué se ve | HU
 > **Groove · Vinilos** — Android · Kotlin · MVVM
 > Entrega final · 28/11/2026 · Responsable de pruebas: Diana Cardozo
 
-## 🎬 Recorrido general de la app
+## 🎬 Rec
+
+https://github.com/user-attachments/assets/819c897d-0e8f-4e6c-9048-b9aa455b64cb
+
+Recorrido general de la app
 
 *Duración aprox. 3 min · Dispositivo físico NAA-LX3 · Android 15 (API 35) · APK remoteDebug contra el backend desplegado.*
 
