@@ -30,7 +30,7 @@ Minuto | Qué se ve | HU
 > **Groove · Vinilos** — Android · Kotlin · MVVM
 > Entrega final · 28/11/2026 · Responsable de pruebas: Diana Cardozo
 
-## 🎬 Rec
+## 🎬 Recorrido
 
 https://github.com/user-attachments/assets/819c897d-0e8f-4e6c-9048-b9aa455b64cb
 
