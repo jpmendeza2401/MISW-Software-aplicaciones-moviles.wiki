@@ -72,5 +72,3 @@ Recorrido general de la app
 - Código de las pruebas: [`[e2e-kraken/](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/tree/dev/e2e-kraken)`](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/tree/dev/e2e-kraken) (rama `dev`)
 - Videos por escenario: [[carpeta de evidencias](https://uniandes-my.sharepoint.com/:f:/r/personal/dp_cardozo_uniandes_edu_co/Documents/Attachments/Mobiles_evidencias_pruebas/evudencias_project/iteracion-3/2026-11-28_2232_NAA-LX3?d=w3254428715e94909bc7e4a9bb51a1600&csf=1&web=1&e=5g4hWA)](https://uniandes-my.sharepoint.com/:f:/r/personal/dp_cardozo_uniandes_edu_co/Documents/Attachments/Mobiles_evidencias_pruebas/evudencias_project/iteracion-3/2026-11-28_2232_NAA-LX3?d=w3254428715e94909bc7e4a9bb51a1600&csf=1&web=1&e=5g4hWA)
 
-## Demo
-recorrido_it3_raw.mp4
