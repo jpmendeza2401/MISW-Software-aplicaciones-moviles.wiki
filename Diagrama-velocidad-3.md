@@ -76,5 +76,3 @@
 <p>La primera semana concentró el desarrollo de las funcionalidades principales correspondientes a HU07, HU08 y HU11. En la segunda semana se realizaron actividades de estabilización, corrección de lint, ajustes en el comportamiento del teclado y pruebas automatizadas con Kraken.</p>
 
 <p>En conclusión, durante el Sprint 3 se mantuvo una actividad constante de integración, acompañada de tareas de desarrollo, pruebas y mejoramiento de la calidad de la aplicación Vinilos.</p>
-
-<p><strong>Nota:</strong> Los PRs considerados corresponden a los siete identificados en GitHub: #90, #91, #92, #106, #107, #108 y #109. La distribución semanal se realizó tomando como referencia las fechas relativas mostradas en GitHub al 29 de noviembre de 2026.</p>
