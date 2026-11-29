@@ -6,19 +6,19 @@
 <h2>PRs integrados por semana</h2>
 
 <p align="center">
-  <img width="1400" height="1000" alt="mermaid-diagram (1)" src="https://github.com/user-attachments/assets/f80f7eff-c8ad-407c-a2a3-a20d209cef1a" />
+  <img width="1400"  alt="mermaid-diagram (1)" src="https://github.com/user-attachments/assets/f80f7eff-c8ad-407c-a2a3-a20d209cef1a" />
 </p>
 
 <h2>Commits por semana</h2>
 
 <p align="center">
-  <img width="1400" height="1000" alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/cf499c05-cbcd-4f26-a88c-3b237c828179" />
+  <img width="1400"  alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/cf499c05-cbcd-4f26-a88c-3b237c828179" />
 </p>
 
 <h2>PRs acumulados</h2>
 
 <p align="center">
-  <img width="1400" height="1000" alt="mermaid-diagram (3)" src="https://github.com/user-attachments/assets/c2b62bc4-7a3a-4fab-9f69-5279e9a546b5" />
+  <img width="1400"  alt="mermaid-diagram (3)" src="https://github.com/user-attachments/assets/c2b62bc4-7a3a-4fab-9f69-5279e9a546b5" />
 </p>
 
 <h2>Detalle</h2>
