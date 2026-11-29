@@ -1,22 +1,17 @@
 <html>
 <body>
 <!--StartFragment--><h1><span>Diagrama de velocidad – Sprint 3</span></h1><p><span>El Sprint 3 tuvo una duración de dos semanas, comprendidas entre el </span><strong><span>16 y el 29 de noviembre de 2026</span></strong><span>. Durante este periodo se trabajaron las historias de usuario HU07, HU08 y HU11, junto con actividades de integración, pruebas, ajustes y optimización.</span></p><h2><span>PRs integrados por semana</span></h2><pre>
-xychart-beta
-    title "Velocidad semanal - PRs integrados a dev"
-    x-axis ["16-22 nov", "23-29 nov"]
-    y-axis "PRs integrados" 0 --> 5
-    bar [3, 4]
-    line [3, 4]
+<img width="1400" height="1000" alt="mermaid-diagram (1)" src="https://github.com/user-attachments/assets/f80f7eff-c8ad-407c-a2a3-a20d209cef1a" />
 
-</pre><h2><span>Commits por semana</span></h2><pre><code><span>xychart-beta
-    title "Velocidad semanal - Commits (sin merges)"
-    x-axis ["16-22 nov", "23-29 nov"]
-    y-axis "Commits" 0 --&gt; 10
-    bar [9, 3]</span></code></pre><h2><span>PRs acumulados</span></h2><pre><code><span>xychart-beta
-    title "PRs integrados acumulados"
-    x-axis ["16-22 nov", "23-29 nov"]
-    y-axis "PRs acumulados" 0 --&gt; 8
-    line [3, 7]</span></code></pre><h2><span>Detalle</span></h2>
+
+</pre><h2><span>Commits por semana</span></h2><pre><code><span>
+<img width="1400" height="1000" alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/cf499c05-cbcd-4f26-a88c-3b237c828179" />
+
+
+<span>PRs acumulados</span>
+<img width="1400" height="1000" alt="mermaid-diagram (3)" src="https://github.com/user-attachments/assets/c2b62bc4-7a3a-4fab-9f69-5279e9a546b5" />
+
+<span>Detalle</span></h2>
 Semana | Periodo | PRs integrados | Commits | PRs acumulados | Entregado
 -- | -- | -- | -- | -- | --
 1 | 16-22 nov | 3 | 9 | 3 | HU07: Crear álbum. HU08: Asociar track con álbum. HU11: Agregar álbum a coleccionista.
